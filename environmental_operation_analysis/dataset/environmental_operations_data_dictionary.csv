@@ -1,0 +1,10 @@
+field_name,data_type_or_unit,description,expected_values_or_rule
+site_code,Text,Unique site identifier,"CHN01, BLR02, HYD03, CBE04, PUN05"
+site_name,Text,Name of industrial site,Plant name
+record_date,Date (YYYY-MM-DD),Date of operational record,2026-10-01 to 2026-11-29
+energy_kwh,kWh,Daily electrical energy consumption,Non-negative numeric value
+runtime_hours,Hours/day,Equipment operating time per day,Expected range 0 to 24
+air_quality_aqi,AQI points,Air quality index reading,Synthetic AQI reading; higher means poorer air quality
+water_ph,pH units,Water acidity/alkalinity reading,Expected range 0 to 14
+maintenance_events,Count/day,Number of maintenance events recorded that day,Whole number >= 0
+operating_status,Category,Daily equipment operating state,"Running, Idle, or Maintenance"
